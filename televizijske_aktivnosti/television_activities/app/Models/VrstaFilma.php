@@ -16,4 +16,7 @@ class VrstaFilma extends Model
     public function vrste_filmova(){
         return $this->hasMany(FilmVrsta::class);
     }
+    public function tv_shows(){
+        return $this->hasMany(TvShowGenre::class,'genre','id');
+    }
 }

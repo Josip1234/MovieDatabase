@@ -17,4 +17,7 @@ class TvShow extends Model
         'number_of_seasons',
         'number_of_episodes'
     ];
+    public function tv_shows_genres(){
+        return $this->hasMany(TvShowGenre::class,'tv_show','id');
+    }
 }
